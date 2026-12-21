@@ -69067,13 +69067,13 @@ entities:
     - type: Transform
       pos: -44.723747,-8.556638
       parent: 2
-- proto: PlushieHypnoTempCap
-  entities:
-  - uid: 11833
-    components:
-    - type: Transform
-      pos: -13.561059,-36.4383
-      parent: 2
+#- proto: PlushieHypnoTempCap
+#  entities:
+#  - uid: 11833
+#    components:
+#    - type: Transform
+#      pos: -13.561059,-36.4383
+#      parent: 2
 - proto: PlushieMothBartender
   entities:
   - uid: 4631
