@@ -3,7 +3,7 @@
   id: UnknownShuttlesTable
   table: !type:AllSelector
     children:
-    - id: UnknownShuttleSampleCollector
+    #- id: UnknownShuttleSampleCollector #CS14 -- Direction decision
     - id: UnknownShuttleCasinoManager
     # Old wizden ones start
 #    - id: UnknownShuttleCargoLost # i'm guessing those got removed?
@@ -14,17 +14,17 @@
     - id: UnknownShuttleNTQuark
     # Old wizden ones end
 
-- type: entity
-  id: UnknownShuttleSampleCollector
-  parent: BaseUnknownShuttleRule
-  components:
-  - type: StationEvent
-    maxOccurrences: 1
-    startAnnouncement:  station-event-unknown-shuttle-incoming
-  - type: PrecognitionResult
-    message: psionic-power-precognition-unknown-shuttle-sample-collector-result-message
-  - type: LoadMapRule
-    gridPath: /Maps/Floof/Shuttles/Event/SampleCollector/samplecollector.yml
+#- type: entity #CS14 -- Direction decision
+#  id: UnknownShuttleSampleCollector
+#  parent: BaseUnknownShuttleRule
+#  components:
+#  - type: StationEvent
+#    maxOccurrences: 1
+#    startAnnouncement:  station-event-unknown-shuttle-incoming
+#  - type: PrecognitionResult
+#    message: psionic-power-precognition-unknown-shuttle-sample-collector-result-message
+#  - type: LoadMapRule
+#    gridPath: /Maps/Floof/Shuttles/Event/SampleCollector/samplecollector.yml
 
 - type: entity
   id: UnknownShuttleCasinoManager
