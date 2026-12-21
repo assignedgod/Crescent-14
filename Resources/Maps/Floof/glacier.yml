@@ -112137,16 +112137,16 @@ entities:
 #    - type: Transform
 #      pos: 83.25753,-31.432085
 #      parent: 2
-- proto: PlushieHypnoTempLO
-  entities:
-  - uid: 6558
-    components:
-    - type: Transform
-      pos: 52.627987,12.584924
-      parent: 2
-    - type: Physics
-      angularDamping: 0
-      linearDamping: 0
+#- proto: PlushieHypnoTempLO
+#  entities:
+#  - uid: 6558
+#    components:
+#    - type: Transform
+#      pos: 52.627987,12.584924
+#      parent: 2
+#    - type: Physics
+#      angularDamping: 0
+#      linearDamping: 0
 - proto: PlushieLamp
   entities:
   - uid: 5982
@@ -112154,16 +112154,16 @@ entities:
     - type: Transform
       pos: 52.26696,11.62869
       parent: 2
-- proto: PlushieLizard
-  entities:
-  - uid: 5958
-    components:
-    - type: MetaData
-      desc: An adorable lizard plushie that seems familiar, poorly resembling an owner of some server on the hit game Spess State 14.. and it reeks of eggnog.
-      name: familiar lizard plushie
-    - type: Transform
-      pos: -36.540283,-29.354275
-      parent: 2
+#- proto: PlushieLizard
+#  entities:
+#  - uid: 5958
+#    components:
+#    - type: MetaData
+#      desc: An adorable lizard plushie that seems familiar, poorly resembling an owner of some server on the hit game Spess State 14.. and it reeks of eggnog.
+#      name: familiar lizard plushie
+#    - type: Transform
+#      pos: -36.540283,-29.354275
+#      parent: 2
   - uid: 12767
     components:
     - type: Transform

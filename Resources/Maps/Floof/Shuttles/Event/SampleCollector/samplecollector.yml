@@ -3075,15 +3075,15 @@ entities:
         [head=2]HypnoTech[/head]
 
         [italic][head=3]Making work a dream![/head][/italic]
-- proto: PlushieHypnoTempCMO
-  entities:
-  - uid: 393
-    components:
-    - type: Transform
-      parent: 384
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: PlushieHypnoTempCMO
+#  entities:
+#  - uid: 393
+#    components:
+#    - type: Transform
+#      parent: 384
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
   - uid: 414
     components:
     - type: Transform
