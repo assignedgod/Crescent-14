@@ -605,7 +605,7 @@
   completetime: 0.1
   materials:
     PrizeTicket: 80
-## Floof Plushies - Start  #CS14 - Like hell they do
+# Floof Plushies - Start  #CS14 - Like hell they do
 #- type: latheRecipe
 #  id: PlushieCentCom
 #  result: PlushieCentCom
@@ -641,6 +641,14 @@
 #- type: latheRecipe
 #  id: PlushieFRavager
 #  result: PlushieFRavager
+#  applyMaterialDiscount: false
+#  completetime: 0.1
+#  materials:
+#    PrizeTicket: 50
+#
+#- type: latheRecipe
+#  id: PlushieChillHuman
+#  result: PlushieChillHuman
 #  applyMaterialDiscount: false
 #  completetime: 0.1
 #  materials:
@@ -1078,7 +1086,7 @@
   materials:
     PrizeTicket: 500
 
-#- type: latheRecipe # CS14: Remove personals
+#- type: latheRecipe # CS14 - Remove these, character references from a different server
 #  id: MadScientistPlushie
 #  result: MadScientistPlushie
 #  applyMaterialDiscount: false
@@ -1358,3 +1366,10 @@
 #  materials:
 #    PrizeTicket: 100
 #
+#- type: latheRecipe
+#  id: PlushieTajaranChef
+#  result: PlushieTajaranChef
+#  applyMaterialDiscount: false
+#  completetime: 0.1
+#  materials:
+#    PrizeTicket: 100

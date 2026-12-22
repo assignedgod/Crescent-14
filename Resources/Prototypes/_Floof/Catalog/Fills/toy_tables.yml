@@ -5,9 +5,9 @@
     - !type:NestedSelector
       tableId: RandomGenericPlushieTable
       weight: 2
-    #- !type:NestedSelector
-    #  tableId: RandomPersonalPlushieTable
-    #  weight: 0.3 # Personal plushies are rare to get from maints
+#    - !type:NestedSelector
+#      tableId: RandomPersonalPlushieTable
+#      weight: 0.3 # Personal plushies are rare to get from maints
     - !type:NestedSelector
       tableId: RandomToyTable
       weight: 1
@@ -18,8 +18,8 @@
     children:
     - !type:NestedSelector
       tableId: RandomGenericPlushieTable
-   # - !type:NestedSelector
-   #   tableId: RandomPersonalPlushieTable
+#    - !type:NestedSelector
+#      tableId: RandomPersonalPlushieTable
 
 - type: entityTable
   id: RandomGenericPlushieTable
@@ -118,7 +118,7 @@
       - id: PlushieAbductorAgent
       - id: PlushieNuke
 
-#- type: entityTable   #CS14
+#- type: entityTable
 #  id: RandomPersonalPlushieTable
 #  table: !type:GroupSelector
 #    children:
@@ -189,6 +189,7 @@
 #    - id: BubblyNursePlushie
 #    - id: StoicPsionicPlushie
 #    - id: MoodyChemistPlushie
+#    - id: PlushieTajaranChef
 #    - !type:GroupSelector # Hypnotemp
 #      children:
 #      - id: PlushieHypnoTempLO
@@ -287,9 +288,9 @@
     - !type:NestedSelector
       tableId: RandomGenericPlushieTable
       weight: 2
-   # - !type:NestedSelector
-   #   tableId: RandomPersonalPlushieTable
-   #   weight: 2
+#   - !type:NestedSelector
+#     tableId: RandomPersonalPlushieTable
+#     weight: 2
     - !type:NestedSelector
       tableId: RandomToyTable
       weight: 2
