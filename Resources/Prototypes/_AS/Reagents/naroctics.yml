@@ -14,14 +14,14 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-scary1"
-          - "reagent-effect-scary2"
-          - "reagent-effect-scary3"
-          - "reagent-effect-scary4"
-          - "reagent-effect-scary5"
-          - "reagent-effect-scary6"
-          - "reagent-effect-scary7"
-          - "reagent-effect-scary8"
+        - "reagent-effect-scary1"
+        - "reagent-effect-scary2"
+        - "reagent-effect-scary3"
+        - "reagent-effect-scary4"
+        - "reagent-effect-scary5"
+        - "reagent-effect-scary6"
+        - "reagent-effect-scary7"
+        - "reagent-effect-scary8"
         probability: 0.1
 
 - type: reagent
@@ -40,18 +40,18 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-agony1"
-          - "reagent-effect-agony2"
-          - "reagent-effect-agony3"
-          - "reagent-effect-agony4"
-          - "reagent-effect-agony5"
-          - "reagent-effect-agony6"
-          - "reagent-effect-agony7"
-          - "reagent-effect-agony8"
+        - "reagent-effect-agony1"
+        - "reagent-effect-agony2"
+        - "reagent-effect-agony3"
+        - "reagent-effect-agony4"
+        - "reagent-effect-agony5"
+        - "reagent-effect-agony6"
+        - "reagent-effect-agony7"
+        - "reagent-effect-agony8"
         probability: 0.5
         conditions:
-          - !type:ReagentThreshold
-            max: 30
+        - !type:ReagentThreshold
+          max: 30
       - !type:HealthChange
         conditions:
         damage:
@@ -77,11 +77,11 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-serenity1"
-          - "reagent-effect-serenity2"
-          - "reagent-effect-serenity3"
-          - "reagent-effect-serenity4"
-          - "reagent-effect-serenity5"
+        - "reagent-effect-serenity1"
+        - "reagent-effect-serenity2"
+        - "reagent-effect-serenity3"
+        - "reagent-effect-serenity4"
+        - "reagent-effect-serenity5"
         probability: 0.1
 
 - type: reagent
@@ -100,11 +100,11 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-confusiol1"
-          - "reagent-effect-confusiol2"
-          - "reagent-effect-confusiol3"
-          - "reagent-effect-confusiol4"
-          - "reagent-effect-confusiol5"
+        - "reagent-effect-confusiol1"
+        - "reagent-effect-confusiol2"
+        - "reagent-effect-confusiol3"
+        - "reagent-effect-confusiol4"
+        - "reagent-effect-confusiol5"
         probability: 0.1
       - !type:MovespeedModifier
         walkSpeedModifier: 0.9
@@ -137,11 +137,11 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-breakdown1"
-          - "reagent-effect-breakdown2"
-          - "reagent-effect-breakdown3"
-          - "reagent-effect-breakdown4"
-          - "reagent-effect-breakdown5"
+        - "reagent-effect-breakdown1"
+        - "reagent-effect-breakdown2"
+        - "reagent-effect-breakdown3"
+        - "reagent-effect-breakdown4"
+        - "reagent-effect-breakdown5"
         probability: 0.5
 
 - type: reagent
@@ -168,39 +168,39 @@
         type: Local
         visualType: Medium
         messages:
-          - "reagent-effect-fairy1"
-          - "reagent-effect-fairy2"
-          - "reagent-effect-fairy3"
-          - "reagent-effect-fairy4"
-          - "reagent-effect-fairy5"
-          - "reagent-effect-fairy6"
-          - "reagent-effect-fairy7"
-          - "reagent-effect-fairy8"
+        - "reagent-effect-fairy1"
+        - "reagent-effect-fairy2"
+        - "reagent-effect-fairy3"
+        - "reagent-effect-fairy4"
+        - "reagent-effect-fairy5"
+        - "reagent-effect-fairy6"
+        - "reagent-effect-fairy7"
+        - "reagent-effect-fairy8"
         probability: 0.5
       - !type:PopupMessage
         type: Local
         visualType: Small
         messages:
-          - "reagent-effect-fairy-fade"
+        - "reagent-effect-fairy-fade"
         probability: 0.35
         conditions:
-          - !type:ReagentThreshold
-            max: 0.5
+        - !type:ReagentThreshold
+          max: 0.5
       - !type:Drunk
         slurSpeech: false
         boozePower: 20
         conditions:
-          - !type:ReagentThreshold
-            min: 13
+        - !type:ReagentThreshold
+          min: 13
       - !type:GenericStatusEffect
         key: Stutter
         component: ScrambledAccent
         conditions:
-          - !type:ReagentThreshold
-            min: 13
+        - !type:ReagentThreshold
+          min: 13
       - !type:GenericStatusEffect
         key: TemporaryBlindness
         component: TemporaryBlindness
         conditions:
-          - !type:ReagentThreshold
-            min: 13
+        - !type:ReagentThreshold
+          min: 13
