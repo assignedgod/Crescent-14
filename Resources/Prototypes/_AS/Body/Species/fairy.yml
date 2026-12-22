@@ -106,7 +106,7 @@
   - type: Speech
     speechSounds: Fairy
     speechVerb: Fairy
-    allowedEmotes: ['Flutter', 'FairyGlimmer', "Flap"]
+    allowedEmotes: ['Flutter', 'FairyGlimmer']
   - type: Fixtures
     fixtures: # TODO: This needs a second fixture just for mob collisions.
       fix1:
@@ -150,8 +150,8 @@
       Male: FairySpeech
       Female: FairySpeech
       Unsexed: FairySpeech
-  - type: BodyEmotes
-    soundsId: FairyBodyEmotes
+  #- type: BodyEmotes #CS14 - We don't have these
+  #  soundsId: FairyBodyEmotes
   - type: FaxableObject
     insertingState: inserting_mouse
   - type: NpcFactionMember

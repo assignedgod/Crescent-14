@@ -4,7 +4,7 @@
   roundStart: true
   prototype: MobFairy
   dollPrototype: AppearanceFairy
-  skinColoration: HumanAnimal # Aurora's Song - Replaced with HumanAnimal
+  skinColoration: Hues
   maleFirstNames: names_fairy_first
   femaleFirstNames: names_fairy_first
   lastNames: names_fairy_last
