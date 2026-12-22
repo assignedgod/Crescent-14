@@ -6,7 +6,6 @@
   physicalDesc: reagent-physical-desc-inky
   flavor: spooky
   color: "#A77C8B"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Narcotic>Bloodstream
       metabolismRate : 0.05
@@ -33,7 +32,6 @@
   physicalDesc: reagent-physical-desc-necrotic
   flavor: sharp
   color: "#412663"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Medicine>Bloodstream
       metabolismRate : 0.1
@@ -72,7 +70,6 @@
   physicalDesc: reagent-physical-desc-inky
   flavor: hope
   color: "#55B82E"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Narcotic>Bloodstream
       metabolismRate : 0.05
@@ -96,7 +93,6 @@
   physicalDesc: reagent-physical-desc-inky
   flavor: mindful
   color: "#A77C8B"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Narcotic>Bloodstream
       metabolismRate : 0.5
@@ -123,7 +119,6 @@
   physicalDesc: reagent-physical-desc-acrid
   flavor: spooky
   color: "#363B4D"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Narcotic>Bloodstream
       metabolismRate: 0.1
@@ -158,7 +153,6 @@
   physicalDesc: reagent-physical-desc-sparkly
   flavor: magical
   color: "#D05183"
-  tags: [ Narcotic ] # Aurora's Song | Narcotic tag required for updated metabolisers
   metabolisms:
     Bloodstream: # Aurora's Song - Narcotic>Bloodstream
       metabolismRate : 0.5
