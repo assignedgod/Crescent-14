@@ -33,7 +33,7 @@
   flavor: sharp
   color: "#412663"
   metabolisms:
-    Bloodstream:
+    Medicine:
       metabolismRate : 0.1
       effects:
       - !type:PopupMessage
