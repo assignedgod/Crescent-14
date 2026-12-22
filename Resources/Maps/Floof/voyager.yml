@@ -92085,7 +92085,7 @@ entities:
 
         [color=#efb341]─────────────────────────────────────────[/color]
 
-        The following layout addresses observed inexperience with gas recycling inside the station Shoko. 
+        The following layout addresses observed inexperience with gas recycling inside the station Shoko.
 
 
         To recycle [color=#efb341][bold]N2O[/bold][/color] ensure the temperature is at least 850K and make sure that the pipes are clear of any clogging.
@@ -92171,9 +92171,9 @@ entities:
         Use the reactor wisely, keep an eye on your pressures and temperatures and remember:
 
 
-        [bold]Respect the pressure. 
+        [bold]Respect the pressure.
 
-        Respect the heat. 
+        Respect the heat.
 
         Respect the reactor.[/bold]
   - uid: 18960
@@ -92513,13 +92513,13 @@ entities:
     - type: Transform
       pos: 27.5,-30.5
       parent: 2
-- proto: PlushieSpawnerRandomPersonal
-  entities:
-  - uid: 16108
-    components:
-    - type: Transform
-      pos: 1.5,26.5
-      parent: 2
+#- proto: PlushieSpawnerRandomPersonal
+#  entities:
+#  - uid: 16108
+#    components:
+#    - type: Transform
+#      pos: 1.5,26.5
+#      parent: 2
 - proto: PlushieSpawnerRandomToy
   entities:
   - uid: 17102
