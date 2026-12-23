@@ -192,6 +192,12 @@
   - type: Temperature
     currentTemperature: 310.15
     specificHeat: 820
+  - type: NodeCrawler # CS-14: INFESTATION
+    revealedComponents:
+    - Content.Shared.Atmos.Components.PipeAppearanceComponent
+    exitNodes:
+      components:
+      - NodeCrawlVentAccess # CS-14: Changes end
 
 - type: entity
   parent: OrganBase
