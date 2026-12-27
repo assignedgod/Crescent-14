@@ -2,7 +2,7 @@
   id: Cum
   parent: [BaseViscous, BaseJuice]
   name: reagent-name-cum
-  group: Biological
+  group: Lewd #CS-14 - move erotic chems to their own tab
   desc: reagent-desc-cum
   physicalDesc: reagent-physical-desc-sticky
   flavor: salty
@@ -20,7 +20,7 @@
   id: NaturalLubricant
   parent: [BaseViscous, BaseJuice]
   name: reagent-name-nat-lube
-  group: Biological
+  group: Lewd #CS-14 - move erotic chems to their own tab
   desc: reagent-desc-nat-lube
   physicalDesc: reagent-physical-desc-shiny
   flavor: funny

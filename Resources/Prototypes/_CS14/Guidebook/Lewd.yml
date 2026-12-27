@@ -1,0 +1,12 @@
+
+- type: guideEntry
+  id: LewdDrinks
+  name: guide-entry-lewdalcohol-recipes
+  text: "/ServerInfo/Guidebook/_CS14/Lewd/LewdDrinks.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: Elements
+  name: guide-entry-lewd-chems
+  text: "/ServerInfo/Guidebook/_CS14/Lewd/Lewd.xml"
+  filterEnabled: True
