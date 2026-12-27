@@ -135,10 +135,10 @@
   - type: Item # fairies are like mice, you can pick them up quickly and store them in a lot of places
     size: Small
     heldPrefix: 0
-  - type: PseudoItem # fairies retain PseudoItem so they get all the regular storage behaviors
-    size: "Small"
-    shape:
-    - 0,1,0,0
+  #- type: PseudoItem # fairies retain PseudoItem so they get all the regular storage behaviors #CS-14: Fairies don't super need this, diabling it stops it from breaking
+  #  size: "Small"
+  #  shape:
+  #  - 0,1,0,0
   - type: Clothing
     quickEquip: false
     sprite: null
