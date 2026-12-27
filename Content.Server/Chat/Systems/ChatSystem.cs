@@ -11,6 +11,7 @@
 using System.Globalization;
 using System.Linq;
 using System.Text;
+using Content.Server._DV.CosmicCult.Components;
 using Content.Server._Floof.Language; // Starlight: Language prefixes
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
@@ -48,7 +49,8 @@ using Robust.Shared.Random;
 using Robust.Shared.Replays;
 using Robust.Shared.Utility;
 using Content.Shared._DV.Chat; // DeltaV - chat enhancements
-using Content.Shared._DV.NodeCrawl; // Crescent14 | check for node crawlers
+using Content.Shared._DV.NodeCrawl;
+using Content.Shared._DV.Psionics.Components; // Crescent14 | check for node crawlers
 
 namespace Content.Server.Chat.Systems;
 
@@ -560,6 +562,8 @@ public sealed partial class ChatSystem : SharedChatSystem
 
 
         var nodeCrawler = GetEntityQuery<NodeCrawlerComponent>(); // Crescent14 - consent protection
+        var astralBody = GetEntityQuery<CosmicAstralBodyComponent>(); // Crescent14 - consent protection
+        var telegnosticProjection = GetEntityQuery<TelegnosticProjectionComponent>(); // Crescent14 - consent protection
 
         foreach (var (session, data) in GetRecipients(source, WhisperMuffledRange))
         {
@@ -578,6 +582,18 @@ public sealed partial class ChatSystem : SharedChatSystem
                 {
                     continue;
                 }
+            }
+
+            var isAstralBody = astralBody.HasComponent(listener); // Crescent 14 - consent protection against astral body eavesdroppers.
+            if (isAstralBody)
+            {
+                continue;
+            }
+
+            var isTelegnosticProjection = telegnosticProjection.HasComponent(listener); // Crescent 14 - consent protection against telegnostic projection eavesdroppers.
+            if (isTelegnosticProjection)
+            {
+                continue;
             }
 
             if (HasComp<GhostHearingComponent>(listener)) // Crescent 14 - Ghosts just shouldn't hear whispers
@@ -1048,6 +1064,8 @@ public sealed partial class ChatSystem : SharedChatSystem
         var xforms = GetEntityQuery<TransformComponent>();
         var blockListening = GetEntityQuery<BlockListeningComponent>(); // DeltaV - block listening
         var nodeCrawler = GetEntityQuery<NodeCrawlerComponent>(); // Crescent14 - consent protection
+        var astralBody = GetEntityQuery<CosmicAstralBodyComponent>(); // Crescent14 - consent protection
+        var telegnosticProjection = GetEntityQuery<TelegnosticProjectionComponent>(); // Crescent14 - consent protection
 
         var transformSource = xforms.GetComponent(source);
         var sourceMapId = transformSource.MapID;
@@ -1077,7 +1095,7 @@ public sealed partial class ChatSystem : SharedChatSystem
             var isVisible = observer || (inRange && _examineSystem.InRangeUnOccluded(source, playerEntity, voiceGetRange));
             // Floofstation edit end
 
-            // Crescent14 edit start | consent protections against vent crawling voyeurs.
+            // Crescent14 edit start | consent protections against vent crawling voyeurs, teleprognostics and astral body eavesdroppers.
             var isVentCrawler = nodeCrawler.HasComponent(playerEntity);
             if(isVentCrawler)
             {
@@ -1087,6 +1105,20 @@ public sealed partial class ChatSystem : SharedChatSystem
                     recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
                     continue;
                 }
+            }
+
+            var isAstralBody = astralBody.HasComponent(playerEntity); // Crescent 14 - consent protection against astral body eavesdroppers.
+            if (isAstralBody)
+            {
+                recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
+                continue;
+            }
+
+            var isTelegnosticProjection = telegnosticProjection.HasComponent(playerEntity); // Crescent 14 - consent protection against telegnostic projection eavesdroppers.
+            if (isTelegnosticProjection)
+            {
+                recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
+                continue;
             }
             // Crescent 14 edit end
 
