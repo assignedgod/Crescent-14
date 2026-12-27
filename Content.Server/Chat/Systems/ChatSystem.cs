@@ -11,7 +11,7 @@
 using System.Globalization;
 using System.Linq;
 using System.Text;
-using Content.Server._DV.CosmicCult.Components;
+using Content.Server._DV.CosmicCult.Components; // Crescent14 | Check for Astral Bodies for consent protection
 using Content.Server._Floof.Language; // Starlight: Language prefixes
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
@@ -49,8 +49,8 @@ using Robust.Shared.Random;
 using Robust.Shared.Replays;
 using Robust.Shared.Utility;
 using Content.Shared._DV.Chat; // DeltaV - chat enhancements
-using Content.Shared._DV.NodeCrawl;
-using Content.Shared._DV.Psionics.Components; // Crescent14 | check for node crawlers
+using Content.Shared._DV.NodeCrawl; // Crescent14 | check for node crawlers
+using Content.Shared._DV.Psionics.Components; // Crescent 14 | Check for Telegnostic Projections
 
 namespace Content.Server.Chat.Systems;
 
