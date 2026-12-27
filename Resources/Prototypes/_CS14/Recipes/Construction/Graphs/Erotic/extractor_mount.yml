@@ -1,0 +1,65 @@
+- node: mount
+  entity: BreedingMountBlue
+  edges:
+    - to: start
+      completed:
+        - !type:SpawnPrototype
+          prototype: PartRodMetal1
+          amount: 1
+        - !type:DeleteEntity
+      steps:
+        - tool: Screwing
+          doAfter: 0.5 # DeltaV
+
+- node: mount
+  entity: BreedingMountPurple
+  edges:
+  - to: start
+    completed:
+    - !type:SpawnPrototype
+      prototype: PartRodMetal1
+      amount: 1
+    - !type:DeleteEntity
+    steps:
+    - tool: Screwing
+      doAfter: 0.5 # DeltaV
+
+- node: mount
+  entity: BreedingMountRed
+  edges:
+  - to: start
+    completed:
+    - !type:SpawnPrototype
+      prototype: PartRodMetal1
+      amount: 1
+    - !type:DeleteEntity
+    steps:
+    - tool: Screwing
+      doAfter: 0.5 # DeltaV
+
+- node: mount
+  entity: BreedingMountTeal
+  edges:
+  - to: start
+    completed:
+    - !type:SpawnPrototype
+      prototype: PartRodMetal1
+      amount: 1
+    - !type:DeleteEntity
+    steps:
+    - tool: Screwing
+      doAfter: 0.5 # DeltaV
+
+- node: mount
+  entity: BreedingMountYellow
+  edges:
+  - to: start
+    completed:
+    - !type:SpawnPrototype
+      prototype: PartRodMetal1
+      amount: 1
+    - !type:DeleteEntity
+    steps:
+    - tool: Screwing
+      doAfter: 0.5 # DeltaV
+
