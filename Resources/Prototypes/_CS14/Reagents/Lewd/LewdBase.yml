@@ -1,0 +1,27 @@
+- type: reagent
+  id: BaseLewdAlcohol
+  group: Lewd Drinks
+  abstract: true
+  slipData:
+    requiredSlipSpeed: 3.5
+  friction: 0.4
+  metabolisms:
+    Digestion:
+      metabolites:
+        Ethanol: 0.12
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+  reactiveEffects:
+    Flammable:
+      methods: [ Touch ]
+      effects:
+      - !type:Flammable
+  tileReactions:
+  - !type:FlammableTileReaction
+    temperatureMultiplier: 1.35
+  plantMetabolism:
+  - !type:PlantAdjustNutrition
+    amount: 0.25
+  - !type:PlantAdjustWater
+    amount: 0.7

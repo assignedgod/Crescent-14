@@ -1,7 +1,7 @@
 - type: reagent
   id: WolfsLustfulInferno
   name: reagent-name-wolfslustfulinferno
-  parent: BaseAlcohol
+  parent: BaseLewdAlcohol #CS-14 -- Move horny drinks to their own tab
   desc: reagent-desc-wolfslustfulinferno
   physicalDesc: reagent-physical-desc-blazing
   flavor: wolfslustfulinferno
@@ -36,25 +36,25 @@
   metamorphicChangeColor: true
   fizziness: 0.3
 
-- type: reagent
-  id: BaxShots
-  name: reagent-name-baxshots
-  parent: BaseAlcohol
-  desc: reagent-desc-baxshots
-  physicalDesc: reagent-physical-desc-smooth
-  flavor: baxshots
-  color: "#f4615e"
-  metamorphicSprite:
-    sprite: _Euphoria/Objects/Consumable/Drinks/baxshots.rsi
-    state: icon_empty
-  metamorphicMaxFillLevels: 3
-  metamorphicFillBaseName: fill-
-  metamorphicChangeColor: false
-  metabolisms:
-    Digestion:
-      metabolites:
-        Ethanol: 0.08
-        Pomelustine: 0.2
+#- type: reagent #CS-14 - Character reference from a different server
+#  id: BaxShots
+#  name: reagent-name-baxshots
+#  parent: BaseAlcohol
+#  desc: reagent-desc-baxshots
+#  physicalDesc: reagent-physical-desc-smooth
+#  flavor: baxshots
+#  color: "#f4615e"
+#  metamorphicSprite:
+#    sprite: _Euphoria/Objects/Consumable/Drinks/baxshots.rsi
+#    state: icon_empty
+#  metamorphicMaxFillLevels: 3
+#  metamorphicFillBaseName: fill-
+#  metamorphicChangeColor: false
+#  metabolisms:
+#    Digestion:
+#      metabolites:
+#        Ethanol: 0.08
+#        Pomelustine: 0.2
 
 - type: reagent
   id: GibtoniteFroth
