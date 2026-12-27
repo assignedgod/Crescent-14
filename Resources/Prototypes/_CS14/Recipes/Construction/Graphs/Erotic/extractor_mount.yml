@@ -1,65 +1,75 @@
-- node: mountblue
-  entity: BreedingMountBlue
-  edges:
+- type: constructionGraph
+  id: Lewd
+  start: start
+  graph:
+  - node: start
+
+  # Blue breeding mount
+  - node: mountblue
+    entity: BreedingMountBlue
+    edges:
     - to: start
       completed:
-        - !type:SpawnPrototype
-          prototype: PartRodMetal1
-          amount: 1
-        - !type:DeleteEntity
+      - !type:SpawnPrototype
+        prototype: PartRodMetal1
+        amount: 1
+      - !type:DeleteEntity
       steps:
-        - tool: Screwing
-          doAfter: 0.5 # DeltaV
+      - tool: Screwing
+        doAfter: 0.5
 
-- node: mountpurple
-  entity: BreedingMountPurple
-  edges:
-  - to: start
-    completed:
-    - !type:SpawnPrototype
-      prototype: PartRodMetal1
-      amount: 1
-    - !type:DeleteEntity
-    steps:
-    - tool: Screwing
-      doAfter: 0.5 # DeltaV
+  # Purple breeding mount
+  - node: mountpurple
+    entity: BreedingMountPurple
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: PartRodMetal1
+        amount: 1
+      - !type:DeleteEntity
+      steps:
+      - tool: Screwing
+        doAfter: 0.5
 
-- node: mountred
-  entity: BreedingMountRed
-  edges:
-  - to: start
-    completed:
-    - !type:SpawnPrototype
-      prototype: PartRodMetal1
-      amount: 1
-    - !type:DeleteEntity
-    steps:
-    - tool: Screwing
-      doAfter: 0.5 # DeltaV
+  # Red breeding mount
+  - node: mountred
+    entity: BreedingMountRed
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: PartRodMetal1
+        amount: 1
+      - !type:DeleteEntity
+      steps:
+      - tool: Screwing
+        doAfter: 0.5
 
-- node: mountteal
-  entity: BreedingMountTeal
-  edges:
-  - to: start
-    completed:
-    - !type:SpawnPrototype
-      prototype: PartRodMetal1
-      amount: 1
-    - !type:DeleteEntity
-    steps:
-    - tool: Screwing
-      doAfter: 0.5 # DeltaV
+  # Teal breeding mount
+  - node: mountteal
+    entity: BreedingMountTeal
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: PartRodMetal1
+        amount: 1
+      - !type:DeleteEntity
+      steps:
+      - tool: Screwing
+        doAfter: 0.5
 
-- node: mountyellow
-  entity: BreedingMountYellow
-  edges:
-  - to: start
-    completed:
-    - !type:SpawnPrototype
-      prototype: PartRodMetal1
-      amount: 1
-    - !type:DeleteEntity
-    steps:
-    - tool: Screwing
-      doAfter: 0.5 # DeltaV
-
+  # Yellow breeding mount
+  - node: mountyellow
+    entity: BreedingMountYellow
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: PartRodMetal1
+        amount: 1
+      - !type:DeleteEntity
+      steps:
+      - tool: Screwing
+        doAfter: 0.5
