@@ -1,4 +1,4 @@
-- node: mount
+- node: mountblue
   entity: BreedingMountBlue
   edges:
     - to: start
@@ -11,7 +11,7 @@
         - tool: Screwing
           doAfter: 0.5 # DeltaV
 
-- node: mount
+- node: mountpurple
   entity: BreedingMountPurple
   edges:
   - to: start
@@ -24,7 +24,7 @@
     - tool: Screwing
       doAfter: 0.5 # DeltaV
 
-- node: mount
+- node: mountred
   entity: BreedingMountRed
   edges:
   - to: start
@@ -37,7 +37,7 @@
     - tool: Screwing
       doAfter: 0.5 # DeltaV
 
-- node: mount
+- node: mountteal
   entity: BreedingMountTeal
   edges:
   - to: start
@@ -50,7 +50,7 @@
     - tool: Screwing
       doAfter: 0.5 # DeltaV
 
-- node: mount
+- node: mountyellow
   entity: BreedingMountYellow
   edges:
   - to: start
