@@ -5,6 +5,6 @@
     <Label Name="RadiusLabel" Margin="0 8 0 0" />
     <Slider Name="RadiusSlider" MinValue="1" MaxValue="2" HorizontalExpand="True" />
     <Label Name="EnergyLabel" Margin="0 8 0 0" />
-    <Slider Name="EnergySlider" MinValue="0" MaxValue="10" HorizontalExpand="True" />
+    <Slider Name="EnergySlider" MinValue="3" MaxValue="10" HorizontalExpand="True" /> <!-- CS14 - Change min value to 3 -->
   </BoxContainer>
 </DefaultWindow>
