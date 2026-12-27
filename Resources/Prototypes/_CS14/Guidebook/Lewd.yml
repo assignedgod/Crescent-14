@@ -6,7 +6,7 @@
   filterEnabled: True
 
 - type: guideEntry
-  id: Elements
+  id: Lewd
   name: guide-entry-lewd-chems
   text: "/ServerInfo/Guidebook/_CS14/Lewd/Lewd.xml"
   filterEnabled: True
