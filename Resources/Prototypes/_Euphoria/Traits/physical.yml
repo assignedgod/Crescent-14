@@ -465,6 +465,7 @@
       - Feroxi
       - Arachnid
       - Allulalo #these three species all use their mouths to attack instead of hands.
+      - Fairy # CS-14
   effects:
   - !type:ModifyUnarmedTraitEffect
     soundHit:
@@ -493,6 +494,7 @@
     - Feroxi
     - Arachnid
     - Allulalo #these three species all use their mouths to attack instead of hands.
+    - Fairy # CS-14
   effects:
   - !type:ModifyUnarmedTraitEffect
     soundHit:
@@ -521,6 +523,7 @@
     - Feroxi
     - Arachnid
     - Allulalo #these three species all use their mouths to attack instead of hands.
+    - Fairy # CS-14
   effects:
   - !type:ModifyUnarmedTraitEffect
     soundHit:
@@ -543,6 +546,7 @@
     - Feroxi
     - Arachnid
     - Allulalo #these three species all use their mouths to attack instead of hands.
+    - Fairy # CS-14
   effects:
   - !type:ModifyUnarmedTraitEffect
     flatDamageIncrease:
