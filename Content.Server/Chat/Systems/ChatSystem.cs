@@ -11,6 +11,7 @@
 using System.Globalization;
 using System.Linq;
 using System.Text;
+using Content.Server._DV.CosmicCult.Components; // Crescent14 | Check for Astral Bodies for consent protection
 using Content.Server._Floof.Language; // Starlight: Language prefixes
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
@@ -48,6 +49,8 @@ using Robust.Shared.Random;
 using Robust.Shared.Replays;
 using Robust.Shared.Utility;
 using Content.Shared._DV.Chat; // DeltaV - chat enhancements
+using Content.Shared._DV.NodeCrawl; // Crescent14 | check for node crawlers
+using Content.Shared._DV.Psionics.Components; // Crescent 14 | Check for Telegnostic Projections
 
 namespace Content.Server.Chat.Systems;
 
@@ -558,6 +561,10 @@ public sealed partial class ChatSystem : SharedChatSystem
         //     ("message", FormattedMessage.EscapeText(obfuscatedMessage)));
 
 
+        var nodeCrawler = GetEntityQuery<NodeCrawlerComponent>(); // Crescent14 - consent protection
+        var astralBody = GetEntityQuery<CosmicAstralBodyComponent>(); // Crescent14 - consent protection
+        var telegnosticProjection = GetEntityQuery<TelegnosticProjectionComponent>(); // Crescent14 - consent protection
+
         foreach (var (session, data) in GetRecipients(source, WhisperMuffledRange))
         {
             EntityUid listener;
@@ -565,6 +572,34 @@ public sealed partial class ChatSystem : SharedChatSystem
             if (session.AttachedEntity is not { Valid: true } playerEntity)
                 continue;
             listener = session.AttachedEntity.Value;
+
+            // Crescent14 | consent protections against vent crawling eavesdroppers.
+            var isVentCrawler = nodeCrawler.HasComponent(listener);
+            if(isVentCrawler)
+            {
+                TryComp<NodeCrawlerComponent>(listener, out var nodeCrawlerComp);
+                if (nodeCrawlerComp?.Mover is not null) // check that there is a mover value, meaning that the entity is currently crawling through nodes.
+                {
+                    continue;
+                }
+            }
+
+            var isAstralBody = astralBody.HasComponent(listener); // Crescent 14 - consent protection against astral body eavesdroppers.
+            if (isAstralBody)
+            {
+                continue;
+            }
+
+            var isTelegnosticProjection = telegnosticProjection.HasComponent(listener); // Crescent 14 - consent protection against telegnostic projection eavesdroppers.
+            if (isTelegnosticProjection)
+            {
+                continue;
+            }
+
+            if (HasComp<GhostHearingComponent>(listener)) // Crescent 14 - Ghosts just shouldn't hear whispers
+            {
+                continue;
+            }
 
             if (MessageRangeCheck(session, data, range) != MessageRangeCheckResult.Full)
                 continue; // Won't get logged to chat, and ghosts are too far away to see the pop-up, so we just won't send it to them.
@@ -1028,6 +1063,9 @@ public sealed partial class ChatSystem : SharedChatSystem
         var ghostHearing = GetEntityQuery<GhostHearingComponent>();
         var xforms = GetEntityQuery<TransformComponent>();
         var blockListening = GetEntityQuery<BlockListeningComponent>(); // DeltaV - block listening
+        var nodeCrawler = GetEntityQuery<NodeCrawlerComponent>(); // Crescent14 - consent protection
+        var astralBody = GetEntityQuery<CosmicAstralBodyComponent>(); // Crescent14 - consent protection
+        var telegnosticProjection = GetEntityQuery<TelegnosticProjectionComponent>(); // Crescent14 - consent protection
 
         var transformSource = xforms.GetComponent(source);
         var sourceMapId = transformSource.MapID;
@@ -1057,16 +1095,42 @@ public sealed partial class ChatSystem : SharedChatSystem
             var isVisible = observer || (inRange && _examineSystem.InRangeUnOccluded(source, playerEntity, voiceGetRange));
             // Floofstation edit end
 
+            // Crescent14 edit start | consent protections against vent crawling voyeurs, teleprognostics and astral body eavesdroppers.
+            var isVentCrawler = nodeCrawler.HasComponent(playerEntity);
+            if(isVentCrawler)
+            {
+                TryComp<NodeCrawlerComponent>(playerEntity, out var nodeCrawlerComp);
+                if (nodeCrawlerComp?.Mover is not null) // check that there is a mover value, meaning that the entity is currently crawling through nodes.
+                {
+                    recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
+                    continue;
+                }
+            }
+
+            var isAstralBody = astralBody.HasComponent(playerEntity); // Crescent 14 - consent protection against astral body eavesdroppers.
+            if (isAstralBody)
+            {
+                recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
+                continue;
+            }
+
+            var isTelegnosticProjection = telegnosticProjection.HasComponent(playerEntity); // Crescent 14 - consent protection against telegnostic projection eavesdroppers.
+            if (isTelegnosticProjection)
+            {
+                recipients.Add(player, new ICChatRecipientData(distance, true, Subtle: false, InLOS: isVisible));
+                continue;
+            }
+            // Crescent 14 edit end
+
             // even if they are a ghost hearer, in some situations we still need the range
             if (distance < voiceGetRange && !observer)
             {
-                // Euphoria | Hide Subtle from Non-Admin Ghosts
                 recipients.Add(player, new ICChatRecipientData(distance, observer, Subtle: !isDead, InLOS: isVisible));
                 continue;
             }
 
-            if (observer)
-                recipients.Add(player, new ICChatRecipientData(-1, true, InLOS: isVisible));
+            if (observer) // Crescent14 | Not even admins should be hearing subtles. We have logs for that. Added Subtle: !isDead
+                recipients.Add(player, new ICChatRecipientData(-1, true, Subtle: !isDead, InLOS: isVisible));
         }
 
         RaiseLocalEvent(new ExpandICChatRecipientsEvent(source, voiceGetRange, recipients));
