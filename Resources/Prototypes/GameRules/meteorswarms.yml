@@ -261,9 +261,9 @@
     - id: ImmovableRodWeh
       prob: 0.0075
       orGroup: rodProto
-    - id: ImmovableRodDildo # Floofstation - dildo rod
-      prob: 0.0075
-      orGroup: rodProto
+   #- id: ImmovableRodDildo # Floofstation - dildo rod #Cs14 -- Remove as a direction decision
+   #  prob: 0.0075
+   #  orGroup: rodProto
 
 - type: entity
   parent: GameRuleMeteorSwarm
