@@ -1,6 +1,6 @@
 - type: reagent
   id: BaseLewdAlcohol
-  group: Lewd Drinks
+  group: LewdDrinks
   abstract: true
   slipData:
     requiredSlipSpeed: 3.5
