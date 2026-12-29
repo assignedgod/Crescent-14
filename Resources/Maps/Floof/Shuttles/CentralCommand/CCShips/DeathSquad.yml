@@ -5434,13 +5434,13 @@ entities:
     - type: Transform
       pos: -4.5,-1.5
       parent: 1
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 316
-    components:
-    - type: Transform
-      pos: -3.5,2.5
-      parent: 1
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 316
+#    components:
+#    - type: Transform
+#      pos: -3.5,2.5
+#      parent: 1
 - proto: MedkitBruteFilled
   entities:
   - uid: 1270

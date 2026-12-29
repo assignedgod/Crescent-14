@@ -251183,38 +251183,38 @@ entities:
     - type: Transform
       pos: -31.379501,-34.23435
       parent: 2
-- proto: TorsoHuman
-  entities:
-  - uid: 37338
-    components:
-    - type: Transform
-      pos: -78.468315,-68.60244
-      parent: 2
-  - uid: 37339
-    components:
-    - type: Transform
-      pos: -78.4579,-68.17506
-      parent: 2
-  - uid: 37340
-    components:
-    - type: Transform
-      pos: -78.468315,-67.7581
-      parent: 2
-  - uid: 37341
-    components:
-    - type: Transform
-      pos: -78.44748,-67.33072
-      parent: 2
-  - uid: 37342
-    components:
-    - type: Transform
-      pos: -78.44748,-66.913765
-      parent: 2
-  - uid: 37343
-    components:
-    - type: Transform
-      pos: -78.44748,-66.50723
-      parent: 2
+#- proto: TorsoHuman #Cs14- Remove failing protos
+#  entities:
+#  - uid: 37338
+#    components:S
+#    - type: Transform
+#      pos: -78.468315,-68.60244
+#      parent: 2
+#  - uid: 37339
+#    components:
+#    - type: Transform
+#      pos: -78.4579,-68.17506
+#      parent: 2
+#  - uid: 37340
+#    components:
+#    - type: Transform
+#      pos: -78.468315,-67.7581
+#      parent: 2
+#  - uid: 37341
+#    components:
+#    - type: Transform
+#      pos: -78.44748,-67.33072
+#      parent: 2
+#  - uid: 37342
+#    components:
+#    - type: Transform
+#      pos: -78.44748,-66.913765
+#      parent: 2
+#  - uid: 37343
+#    components:
+#    - type: Transform
+#      pos: -78.44748,-66.50723
+#      parent: 2
 - proto: ToyFigurinePassenger
   entities:
   - uid: 37344

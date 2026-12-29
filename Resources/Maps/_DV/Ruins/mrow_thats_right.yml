@@ -1728,13 +1728,13 @@ entities:
     - type: Transform
       pos: 16.5,-9.5
       parent: 1
-- proto: BoneGel
-  entities:
-  - uid: 407
-    components:
-    - type: Transform
-      pos: 13.499078,-13.481965
-      parent: 1
+#- proto: BoneGel #Cs14- Remove failing protos
+#  entities:
+#  - uid: 407
+#    components:
+#    - type: Transform
+#      pos: 13.499078,-13.481965
+#      parent: 1
 - proto: Bucket
   entities:
   - uid: 171
@@ -3564,14 +3564,14 @@ entities:
     - type: Transform
       pos: 15.5,-12.5
       parent: 1
-- proto: OrganFelinidEars
-  entities:
-  - uid: 304
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 15.513071,-23.52575
-      parent: 1
+#- proto: OrganFelinidEars #Cs14- Remove failing protos
+#  entities:
+#  - uid: 304
+#    components:
+#    - type: Transform
+#      rot: 3.141592653589793 rad
+#      pos: 15.513071,-23.52575
+#      parent: 1
   - uid: 305
     components:
     - type: Transform

@@ -9381,13 +9381,13 @@ entities:
     - type: Transform
       pos: 23.5,9.5
       parent: 2
-- proto: Autoclave
-  entities:
-  - uid: 12913
-    components:
-    - type: Transform
-      pos: 38.5,-25.5
-      parent: 2
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 12913
+#    components:
+#    - type: Transform
+#      pos: 38.5,-25.5
+#      parent: 2
 - proto: Autolathe
   entities:
   - uid: 10954
@@ -68435,13 +68435,13 @@ entities:
     - type: Transform
       pos: 28.5,-25.5
       parent: 2
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 2956
-    components:
-    - type: Transform
-      pos: 31.5,-28.5
-      parent: 2
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 2956
+#    components:
+#    - type: Transform
+#      pos: 31.5,-28.5
+#      parent: 2
 - proto: MedicalRecordsComputerCircuitboard
   entities:
   - uid: 9317

@@ -23078,13 +23078,13 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 39.412643,18.249908
       parent: 33
-- proto: Autoclave
-  entities:
-  - uid: 20775
-    components:
-    - type: Transform
-      pos: -85.5,0.5
-      parent: 33
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 20775
+#    components:
+#    - type: Transform
+#      pos: -85.5,0.5
+#      parent: 33
 - proto: BalloonCorgi
   entities:
   - uid: 24415
@@ -160659,13 +160659,13 @@ entities:
     - type: Transform
       pos: -46.5,19.5
       parent: 33
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 10903
-    components:
-    - type: Transform
-      pos: -84.5,1.5
-      parent: 33
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 10903
+#    components:
+#    - type: Transform
+#      pos: -84.5,1.5
+#      parent: 33
 - proto: MedicalScanner
   entities:
   - uid: 1711

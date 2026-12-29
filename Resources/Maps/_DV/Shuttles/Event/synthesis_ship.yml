@@ -1674,15 +1674,15 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 5.5,-3.5
       parent: 1
-- proto: HeadVulpkanin
-  entities:
-  - uid: 37
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: HeadVulpkanin #Cs14- Remove failing protos
+#  entities:
+#  - uid: 37
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: KitchenReagentGrinder
   entities:
   - uid: 240
@@ -1690,24 +1690,24 @@ entities:
     - type: Transform
       pos: 7.5,2.5
       parent: 1
-- proto: LeftFootKobold
-  entities:
-  - uid: 39
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-- proto: LeftLegVulpkanin
-  entities:
-  - uid: 38
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: LeftFootKobold #Cs14- Remove failing protos
+#  entities:
+#  - uid: 39
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
+#- proto: LeftLegVulpkanin
+#  entities:
+#  - uid: 38
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: LockerChemistryFilled
   entities:
   - uid: 275
@@ -1940,24 +1940,24 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
-- proto: RightArmMonkey
-  entities:
-  - uid: 29
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-- proto: RightFootKobold
-  entities:
-  - uid: 30
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: RightArmMonkey #Cs14- Remove failing protos
+#  entities:
+#  - uid: 29
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
+#- proto: RightFootKobold
+#  entities:
+#  - uid: 30
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: SheetPlasma10
   entities:
   - uid: 51
@@ -2183,15 +2183,15 @@ entities:
     - type: Transform
       pos: 2.4860587,-2.4936779
       parent: 1
-- proto: TorsoHarpy
-  entities:
-  - uid: 35
-    components:
-    - type: Transform
-      parent: 28
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: TorsoHarpy #Cs14- Remove failing protos
+#  entities:
+#  - uid: 35
+#    components:
+#    - type: Transform
+#      parent: 28
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: VendingMachineChemicalsSyndicate
   entities:
   - uid: 138

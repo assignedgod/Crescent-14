@@ -133343,13 +133343,13 @@ entities:
     - type: Transform
       pos: 55.45177,-34.498474
       parent: 6747
-- proto: OrganMouseStomach
-  entities:
-  - uid: 29729
-    components:
-    - type: Transform
-      pos: -62.398544,-84.017204
-      parent: 6747
+#- proto: OrganMouseStomach #Cs14- Remove failing protos
+#  entities:
+#  - uid: 29729
+#    components:
+#    - type: Transform
+#      pos: -62.398544,-84.017204
+#      parent: 6747
 - proto: OxygenCanister
   entities:
   - uid: 113

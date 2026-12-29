@@ -17331,13 +17331,13 @@ entities:
     - type: Transform
       pos: -12.5,40.5
       parent: 2
-- proto: Autoclave
-  entities:
-  - uid: 2634
-    components:
-    - type: Transform
-      pos: -8.5,-7.5
-      parent: 2
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 2634
+#    components:
+#    - type: Transform
+#      pos: -8.5,-7.5
+#      parent: 2
 - proto: Autolathe
   entities:
   - uid: 4708
@@ -101314,14 +101314,14 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -29.773567,38.976112
       parent: 2
-- proto: LeftFootHuman
-  entities:
-  - uid: 10642
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -27.969921,52.315044
-      parent: 2
+#- proto: LeftFootHuman #Cs14- Remove failing protos
+#  entities:
+#  - uid: 10642
+#    components:
+#    - type: Transform
+#      rot: -1.5707963267948966 rad
+#      pos: -27.969921,52.315044
+#      parent: 2
 - proto: LeftHandHuman
   entities:
   - uid: 10643
@@ -124258,14 +124258,14 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -5.675356,-29.228287
       parent: 2
-- proto: RightHandHuman
-  entities:
-  - uid: 14276
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -29.105782,38.991737
-      parent: 2
+#- proto: RightHandHuman #Cs14- Remove failing protos
+#  entities:
+#  - uid: 14276
+#    components:
+#    - type: Transform
+#      rot: -1.5707963267948966 rad
+#      pos: -29.105782,38.991737
+#      parent: 2
   - uid: 14277
     components:
     - type: Transform

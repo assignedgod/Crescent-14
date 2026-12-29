@@ -2854,34 +2854,34 @@ entities:
     - type: Transform
       pos: 11.5,17.5
       parent: 1
-- proto: LeftArmSkeleton
-  entities:
-  - uid: 727
-    components:
-    - type: Transform
-      pos: 9.61384,17.458944
-      parent: 1
-- proto: LeftFootSkeleton
-  entities:
-  - uid: 733
-    components:
-    - type: Transform
-      pos: 9.572174,17.323528
-      parent: 1
-- proto: LeftHandSkeleton
-  entities:
-  - uid: 732
-    components:
-    - type: Transform
-      pos: 9.686757,17.396444
-      parent: 1
-- proto: LeftLegSkeleton
-  entities:
-  - uid: 728
-    components:
-    - type: Transform
-      pos: 9.290924,17.448528
-      parent: 1
+#- proto: LeftArmSkeleton #Cs14- Remove failing protos
+#  entities:
+#  - uid: 727
+#    components:
+#    - type: Transform
+#      pos: 9.61384,17.458944
+#      parent: 1
+#- proto: LeftFootSkeleton
+#  entities:
+#  - uid: 733
+#    components:
+#    - type: Transform
+#      pos: 9.572174,17.323528
+#      parent: 1
+#- proto: LeftHandSkeleton
+#  entities:
+#  - uid: 732
+#    components:
+#    - type: Transform
+#      pos: 9.686757,17.396444
+#      parent: 1
+#- proto: LeftLegSkeleton
+#  entities:
+#  - uid: 728
+#    components:
+#    - type: Transform
+#      pos: 9.290924,17.448528
+#      parent: 1
 - proto: LockerOldAISat
   entities:
   - uid: 674
@@ -3340,34 +3340,34 @@ entities:
     - type: Transform
       pos: 23.5,19.5
       parent: 1
-- proto: RightArmSkeleton
-  entities:
-  - uid: 726
-    components:
-    - type: Transform
-      pos: 9.33259,17.448528
-      parent: 1
-- proto: RightFootSkeleton
-  entities:
-  - uid: 730
-    components:
-    - type: Transform
-      pos: 9.42634,17.396444
-      parent: 1
-- proto: RightHandSkeleton
-  entities:
-  - uid: 731
-    components:
-    - type: Transform
-      pos: 9.228424,17.365194
-      parent: 1
-- proto: RightLegSkeleton
-  entities:
-  - uid: 729
-    components:
-    - type: Transform
-      pos: 9.728424,17.396444
-      parent: 1
+#- proto: RightArmSkeleton #Cs14- Remove failing protos
+#  entities:
+#  - uid: 726
+#    components:
+#    - type: Transform
+#      pos: 9.33259,17.448528
+#      parent: 1
+#- proto: RightFootSkeleton
+#  entities:
+#  - uid: 730
+#    components:
+#    - type: Transform
+#      pos: 9.42634,17.396444
+#      parent: 1
+#- proto: RightHandSkeleton
+#  entities:
+#  - uid: 731
+#    components:
+#    - type: Transform
+#      pos: 9.228424,17.365194
+#      parent: 1
+#- proto: RightLegSkeleton
+#  entities:
+#  - uid: 729
+#    components:
+#    - type: Transform
+#      pos: 9.728424,17.396444
+#      parent: 1
 - proto: SalvageCanisterSpawner
   entities:
   - uid: 626

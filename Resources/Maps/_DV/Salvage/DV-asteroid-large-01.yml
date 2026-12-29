@@ -4025,14 +4025,14 @@ entities:
     - type: Transform
       pos: -4.5,3.5
       parent: 1
-- proto: TorsoHuman
-  entities:
-  - uid: 532
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -4.682309,0.6273222
-      parent: 1
+#- proto: TorsoHuman #Cs14- Remove failing protos
+#  entities:
+#  - uid: 532
+#    components:
+#    - type: Transform
+#      rot: 1.5707963267948966 rad
+#      pos: -4.682309,0.6273222
+#      parent: 1
 - proto: WallSolid
   entities:
   - uid: 277

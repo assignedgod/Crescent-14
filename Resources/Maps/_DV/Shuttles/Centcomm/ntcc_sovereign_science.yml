@@ -1208,34 +1208,34 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 3.5,7.5
       parent: 1
-- proto: AugmentPowerCellSlot
-  entities:
-  - uid: 935
-    components:
-    - type: Transform
-      pos: -2.5138278,1.6870084
-      parent: 1
-- proto: AugmentRechargerAPC
-  entities:
-  - uid: 936
-    components:
-    - type: Transform
-      pos: -2.2794528,1.4526334
-      parent: 1
-- proto: AugmentToolsPanel
-  entities:
-  - uid: 952
-    components:
-    - type: Transform
-      pos: -2.621342,1.2206523
-      parent: 1
-- proto: Autoclave
-  entities:
-  - uid: 789
-    components:
-    - type: Transform
-      pos: -5.5,8.5
-      parent: 1
+#- proto: AugmentPowerCellSlot #Cs14- Remove failing protos
+#  entities:
+#  - uid: 935
+#    components:
+#    - type: Transform
+#      pos: -2.5138278,1.6870084
+#      parent: 1
+#- proto: AugmentRechargerAPC
+#  entities:
+#  - uid: 936
+#    components:
+#    - type: Transform
+#      pos: -2.2794528,1.4526334
+#      parent: 1
+#- proto: AugmentToolsPanel #Cs14- Remove failing protos
+#  entities:
+#  - uid: 952
+#    components:
+#    - type: Transform
+#      pos: -2.621342,1.2206523
+#      parent: 1
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 789
+#    components:
+#    - type: Transform
+#      pos: -5.5,8.5
+#      parent: 1
 - proto: BlastDoor
   entities:
   - uid: 735
@@ -2718,13 +2718,13 @@ entities:
     - type: Transform
       pos: 2.5,-13.5
       parent: 1
-- proto: ClothingHandsGlovesMechanicalSurgical
-  entities:
-  - uid: 1144
-    components:
-    - type: Transform
-      pos: -5.5920124,6.737316
-      parent: 1
+#- proto: ClothingHandsGlovesMechanicalSurgical #Cs14- Remove failing protos
+#  entities:
+#  - uid: 1144
+#    components:
+#    - type: Transform
+#      pos: -5.5920124,6.737316
+#      parent: 1
 - proto: ClothingMaskBreathMedical
   entities:
   - uid: 1150
@@ -5677,13 +5677,13 @@ entities:
     - type: Transform
       pos: 6.612817,4.666243
       parent: 1
-- proto: OmnimedTool
-  entities:
-  - uid: 953
-    components:
-    - type: Transform
-      pos: -3.6175451,7.5062447
-      parent: 1
+#- proto: OmnimedTool #Cs14- Remove failing protos
+#  entities:
+#  - uid: 953
+#    components:
+#    - type: Transform
+#      pos: -3.6175451,7.5062447
+#      parent: 1
 - proto: OperatingTableAdvanced
   entities:
   - uid: 300

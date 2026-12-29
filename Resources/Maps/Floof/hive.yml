@@ -25291,13 +25291,13 @@ entities:
       rot: 3.141592653589793 rad
       pos: -61.522297,-0.71930647
       parent: 1
-- proto: Autoclave
-  entities:
-  - uid: 23535
-    components:
-    - type: Transform
-      pos: 75.5,-20.5
-      parent: 1
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 23535
+#    components:
+#    - type: Transform
+#      pos: 75.5,-20.5
+#      parent: 1
 - proto: Autolathe
   entities:
   - uid: 13501
@@ -148197,13 +148197,13 @@ entities:
     - type: Transform
       pos: 58.5,-10.5
       parent: 1
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 14708
-    components:
-    - type: Transform
-      pos: 75.5,-22.5
-      parent: 1
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 14708
+#    components:
+#    - type: Transform
+#      pos: 75.5,-22.5
+#      parent: 1
 - proto: MedicalScanner
   entities:
   - uid: 16839

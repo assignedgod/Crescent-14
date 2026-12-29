@@ -1130,13 +1130,13 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 10.5,-8.5
       parent: 1
-- proto: Autoclave
-  entities:
-  - uid: 711
-    components:
-    - type: Transform
-      pos: 1.5,10.5
-      parent: 1
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 711
+#    components:
+#    - type: Transform
+#      pos: 1.5,10.5
+#      parent: 1
 - proto: BedsheetMedical
   entities:
   - uid: 1021
@@ -2844,13 +2844,13 @@ entities:
     - type: Transform
       pos: 2.5,-13.5
       parent: 1
-- proto: ClothingHandsGlovesMechanicalSurgical
-  entities:
-  - uid: 1003
-    components:
-    - type: Transform
-      pos: -4.539727,14.635124
-      parent: 1
+#- proto: ClothingHandsGlovesMechanicalSurgical #Cs14- Remove failing protos
+#  entities:
+#  - uid: 1003
+#    components:
+#    - type: Transform
+#      pos: -4.539727,14.635124
+#      parent: 1
   - uid: 1004
     components:
     - type: Transform
@@ -5823,13 +5823,13 @@ entities:
     - type: Transform
       pos: -5.5,5.5
       parent: 1
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 660
-    components:
-    - type: Transform
-      pos: 1.5,14.5
-      parent: 1
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 660
+#    components:
+#    - type: Transform
+#      pos: 1.5,14.5
+#      parent: 1
 - proto: MedicalScanner
   entities:
   - uid: 1105
@@ -5985,13 +5985,13 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -6.5,-1.5
       parent: 1
-- proto: OmnimedTool
-  entities:
-  - uid: 1005
-    components:
-    - type: Transform
-      pos: -4.634011,14.4174
-      parent: 1
+#- proto: OmnimedTool #Cs14- Remove failing protos
+#  entities:
+#  - uid: 1005
+#    components:
+#    - type: Transform
+#      pos: -4.634011,14.4174
+#      parent: 1
   - uid: 1006
     components:
     - type: Transform

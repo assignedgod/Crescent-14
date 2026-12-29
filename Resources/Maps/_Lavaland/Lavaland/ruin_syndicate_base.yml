@@ -1533,16 +1533,16 @@ entities:
     - type: ContainedSolution
       containerName: injector
       container: 5
-- proto: AdvancedRetractor
-  entities:
-  - uid: 11
-    components:
-    - type: Transform
-      pos: 23.974365,-18.458494
-      parent: 1
-    - type: Physics
-      angularDamping: 0
-      linearDamping: 0
+#- proto: AdvancedRetractor #Cs14- Remove failing protos
+#  entities:
+#  - uid: 11
+#    components:
+#    - type: Transform
+#      pos: 23.974365,-18.458494
+#      parent: 1
+#    - type: Physics
+#      angularDamping: 0
+#      linearDamping: 0
 - proto: AirAlarm
   entities:
   - uid: 12
@@ -2554,13 +2554,13 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
-- proto: BoneGel
-  entities:
-  - uid: 126
-    components:
-    - type: Transform
-      pos: 23.318115,-18.302246
-      parent: 1
+#- proto: BoneGel ##Cs14- Remove failing protos
+#  entities:
+#  - uid: 126
+#    components:
+#    - type: Transform
+#      pos: 23.318115,-18.302246
+#      parent: 1
 - proto: BookBartendersManual
   entities:
   - uid: 127
@@ -7009,29 +7009,29 @@ entities:
     - type: Transform
       pos: 19.5,3.5
       parent: 1
-- proto: EnergyCautery
-  entities:
-  - uid: 964
-    components:
-    - type: Transform
-      pos: 24.693115,-18.458494
-      parent: 1
-    - type: Physics
-      angularDamping: 0
-      linearDamping: 0
-- proto: EnergyScalpel
-  entities:
-  - uid: 965
-    components:
-    - type: Transform
-      pos: 24.08374,-18.192871
-      parent: 1
-    - type: Sharp
-      hadBoneSaw: True
-      hadScalpel: True
-    - type: Physics
-      angularDamping: 0
-      linearDamping: 0
+#- proto: EnergyCautery #Cs14- Remove failing protos
+#  entities:
+#  - uid: 964
+#    components:
+#    - type: Transform
+#      pos: 24.693115,-18.458494
+#      parent: 1
+#    - type: Physics
+#      angularDamping: 0
+#      linearDamping: 0
+#- proto: EnergyScalpel #Cs14- Remove failing protos
+#  entities:
+#  - uid: 965
+#    components:
+#    - type: Transform
+#      pos: 24.08374,-18.192871
+#      parent: 1
+#    - type: Sharp
+#      hadBoneSaw: True
+#      hadScalpel: True
+#    - type: Physics
+#      angularDamping: 0
+#      linearDamping: 0
 - proto: FaxMachineSyndie
   entities:
   - uid: 966
@@ -17606,22 +17606,22 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 2741
-    components:
-    - type: Transform
-      pos: 20.5,-14.5
-      parent: 1
-- proto: MedicalCyberneticEyes
-  entities:
-  - uid: 2729
-    components:
-    - type: Transform
-      parent: 2728
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 2741
+#    components:
+#    - type: Transform
+#      pos: 20.5,-14.5
+#      parent: 1
+#- proto: MedicalCyberneticEyes
+#  entities:
+#  - uid: 2729
+#    components:
+#    - type: Transform
+#      parent: 2728
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: MedkitCombatFilled
   entities:
   - uid: 2742

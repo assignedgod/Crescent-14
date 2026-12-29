@@ -3473,22 +3473,22 @@ entities:
     - type: Transform
       pos: 1.5,-2.5
       parent: 549
-- proto: TorsoHuman
-  entities:
-  - uid: 147
-    components:
-    - type: Transform
-      parent: 146
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-  - uid: 149
-    components:
-    - type: Transform
-      parent: 148
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
+#- proto: TorsoHuman #Cs14- Remove failing protos
+#  entities:
+#  - uid: 147
+#    components:
+#    - type: Transform
+#      parent: 146
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
+#  - uid: 149
+#    components:
+#    - type: Transform
+#      parent: 148
+#    - type: Physics
+#      canCollide: False
+#    - type: InsideEntityStorage
 - proto: WallReinforced
   entities:
   - uid: 3

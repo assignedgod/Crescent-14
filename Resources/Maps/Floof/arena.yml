@@ -22352,13 +22352,13 @@ entities:
     - type: Transform
       pos: 40.5,40.5
       parent: 6747
-- proto: Autoclave
-  entities:
-  - uid: 30957
-    components:
-    - type: Transform
-      pos: 13.5,-33.5
-      parent: 6747
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 30957
+#    components:
+#    - type: Transform
+#      pos: 13.5,-33.5
+#      parent: 6747
 - proto: Autolathe
   entities:
   - uid: 3473

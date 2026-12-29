@@ -1087,13 +1087,13 @@ entities:
     - type: Transform
       pos: 2.5,7.5
       parent: 1
-- proto: ClothingHandsGlovesMechanicalSurgical
-  entities:
-  - uid: 317
-    components:
-    - type: Transform
-      pos: 1.4625434,0.6454139
-      parent: 1
+#- proto: ClothingHandsGlovesMechanicalSurgical #Cs14- Remove failing protos
+#  entities:
+#  - uid: 317
+#    components:
+#    - type: Transform
+#      pos: 1.4625434,0.6454139
+#      parent: 1
 - proto: ComputerIFF
   entities:
   - uid: 101
@@ -2171,13 +2171,13 @@ entities:
     - type: Transform
       pos: 3.5,2.5
       parent: 1
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 404
-    components:
-    - type: Transform
-      pos: -1.5,4.5
-      parent: 1
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 404
+#    components:
+#    - type: Transform
+#      pos: -1.5,4.5
+#      parent: 1
 - proto: MedkitAdvancedFilled
   entities:
   - uid: 178
@@ -2233,13 +2233,13 @@ entities:
     - type: Transform
       pos: -1.2406883,-2.5137243
       parent: 1
-- proto: OmnimedTool
-  entities:
-  - uid: 395
-    components:
-    - type: Transform
-      pos: 1.5174475,0.3679924
-      parent: 1
+#- proto: OmnimedTool #Cs14- Remove failing protos
+#  entities:
+#  - uid: 395
+#    components:
+#    - type: Transform
+#      pos: 1.5174475,0.3679924
+#      parent: 1
 - proto: OperatingTableAdvanced
   entities:
   - uid: 332

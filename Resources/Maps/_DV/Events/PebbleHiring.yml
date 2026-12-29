@@ -31251,13 +31251,13 @@ entities:
     - type: Transform
       pos: 28.5,40.5
       parent: 2
-- proto: Autoclave
-  entities:
-  - uid: 17700
-    components:
-    - type: Transform
-      pos: -8.5,53.5
-      parent: 2
+#- proto: Autoclave #Cs14- Remove failing protos
+#  entities:
+#  - uid: 17700
+#    components:
+#    - type: Transform
+#      pos: -8.5,53.5
+#      parent: 2
 - proto: BalloonNT
   entities:
   - uid: 5150
@@ -131227,13 +131227,13 @@ entities:
     - type: Transform
       pos: 25.5,-32.5
       parent: 2
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 17709
-    components:
-    - type: Transform
-      pos: -9.5,55.5
-      parent: 2
+#- proto: MedicalBiofabricator #Cs14- Remove failing protos
+#  entities:
+#  - uid: 17709
+#    components:
+#    - type: Transform
+#      pos: -9.5,55.5
+#      parent: 2
 - proto: MedicalTechFab
   entities:
   - uid: 8127
